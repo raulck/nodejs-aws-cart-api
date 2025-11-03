@@ -1,25 +1,11 @@
-export enum CartStatuses {
-  OPEN = 'OPEN',
-  STATUS = 'STATUS',
-}
+// TypeORM Entities
+export { Cart, CartStatus } from './cart.entity';
+export { CartItem } from './cart-item.entity';
 
+// API Types
 export type Product = {
   id: string;
   title: string;
   description: string;
   price: number;
-};
-
-export type CartItem = {
-  product: Product;
-  count: number;
-};
-
-export type Cart = {
-  id: string;
-  user_id: string;
-  created_at: number;
-  updated_at: number;
-  status: CartStatuses;
-  items: CartItem[];
 };

@@ -1,5 +1,20 @@
 # nodejs-aws-cart-api
 
+## CloudX: AWS Practitioner for JS
+
+### Assignment 8 - Integration with RDS
+
+#### Tasks - what was done
+
+- Cart Service template was forked, cloned, and the NestJS application was run successfully
+- CDK project was created with Lambda function to run the NestJS app with API Gateway integration
+- PostgreSQL RDS instance was created using CDK with default configurations, and VPC/security groups were configured for connectivity
+- Cart and Cart Item models were implemented using TypeORM with environment variables for DB connection securely passed to the Lambda function
+- frontend api path for cart was updated
+- environment variables for db credentials managed by @nestjs/config
+
+## Contact me before review to redeploy service and update frontend application path 
+
 ## Installation
 
 ```bash
